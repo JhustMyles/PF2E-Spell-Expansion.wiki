@@ -1,15 +1,15 @@
-**Moon Frenzy** - Primal:
+### Moon Frenzy - Primal
 - Functions as it does in PF2E
 
 https://github.com/user-attachments/assets/7c97b6bd-b22d-4a99-aca5-5043b5882fb9
 
-**Telekinetic Haul** - Arcane, Occult:
+### Telekinetic Haul - Arcane, Occult
 - Functions as Telekinesis from BG3, but limited to objects and items in the inventory.
 - Could not find a way to have the target radius be one size, and the distance from the targeted object to be another.
 
 https://github.com/user-attachments/assets/6d37069d-c8e8-4d1f-b909-54ffaf2d0292
 
-**Scouting Eye**- Arcane, Occult
+### Scouting Eye- Arcane, Occult
 - Works mostly as it does in PF2E
 - Summon is tiny and can move, provides sight all around itself
 - Darkvision by default, Invulnerable so it has a tangible benefit over Phantasmal Minino
