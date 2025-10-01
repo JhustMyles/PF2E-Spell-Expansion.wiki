@@ -14,7 +14,7 @@ Spells
 
 [home]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki
 [spelltrads]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
-[r0]:
+[r0]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Cantrips
 [r1]:
 [r2]:
 [r3]:
