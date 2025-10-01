@@ -12,8 +12,8 @@ Spells
 * [Rank 5 Spells][r5]
 * [Rank 6 Spells][r6]
 
-[home]:
-[spelltrads]:https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
+[home]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki
+[spelltrads]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
 [r0]:
 [r1]:
 [r2]:
