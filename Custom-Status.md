@@ -1,10 +1,10 @@
-# BUFF:
+# Buff:
 ## Organsight Owner:
 ## Sure Strike Owner:
 ## Oaken Resilience:
 ## Fire Shield:
 
-# DEBUFF:
+# Debuff:
 ## Tethered:
 ## Sure Strike:
 ## Organsight:
