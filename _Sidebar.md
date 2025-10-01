@@ -13,7 +13,7 @@ Spells
 * [Rank 6 Spells][r6]
 
 [home]:
-[spelltrads]:
+[spelltrads]:https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
 [r0]:
 [r1]:
 [r2]:
