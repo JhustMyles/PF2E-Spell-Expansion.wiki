@@ -16,7 +16,7 @@ Spells
 [spelltrads]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
 [r0]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Cantrips
 [r1]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-1-Spells
-[r2]:
+[r2]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-2-Spells
 [r3]:
 [r4]:
 [r5]:
