@@ -5,7 +5,7 @@
 
 https://github.com/user-attachments/assets/dead2fda-79d2-4087-9675-1dfdc3181d1d
 
-**Organsight **- All
+**Organsight** - All
 - Works mostly as it does in PF2E
 - Still working out how to have the caster be the only one to benefit from the extra damage, so look at it as a fun bonus benefit for now. The status gets removed when the target takes damage anyways. :)
 
