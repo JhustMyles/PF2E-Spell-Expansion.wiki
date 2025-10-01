@@ -15,6 +15,7 @@ Spells
 Library
 * [Summons][Su]
 * [Status][St]
+
 [home]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki
 [spelltrads]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
 [r0]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Cantrips
