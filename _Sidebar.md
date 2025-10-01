@@ -25,5 +25,5 @@ Library
 [r4]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-4-Spells
 [r5]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-5-Spells
 [r6]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-6-Spells
-[Su]: 
+[Su]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Summons
 [St]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Custom-Status
