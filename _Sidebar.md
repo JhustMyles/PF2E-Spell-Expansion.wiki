@@ -12,6 +12,9 @@ Spells
 * [Rank 5 Spells][r5]
 * [Rank 6 Spells][r6]
 
+Library
+* [Summons][Su]
+* [Status][St]
 [home]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki
 [spelltrads]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Spell-Traditions
 [r0]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Cantrips
@@ -21,3 +24,5 @@ Spells
 [r4]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-4-Spells
 [r5]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-5-Spells
 [r6]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Rank-6-Spells
+[Su]: 
+[St]: https://github.com/JhustMyles/PF2E-Spell-Expansion/wiki/Custom-Status
