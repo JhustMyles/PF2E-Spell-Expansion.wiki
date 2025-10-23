@@ -1,15 +1,20 @@
 ### Weapon Storm - Arcane, Primal
-- Functions as it does in PF2E
+- Deals your weapons damage with its proper weapon type in a cone or AoE around you
+- Causes any weapon functors to go off on a critical hit
 
-https://github.com/user-attachments/assets/94e4e713-96f3-4336-a03c-36a230fc7c0d
 
-https://github.com/user-attachments/assets/70661ece-4fc9-46a2-93e3-450dd1e41ae0
+https://github.com/user-attachments/assets/26781b54-9f54-4cee-b58a-655f24a64775
+
+https://github.com/user-attachments/assets/f45749a4-3cfe-4a26-8f57-9196152ec3d8
+
+
 
 ### Tortoise and the Hare - Primal, Occult
 - Functions as it does in PF2E
 - When casting on a given target, if they fail or crit fail the save, TatH will give the caster a status that unlocks "Hare" which is essentially the Haste spell with a more limited duration.
 
-https://github.com/user-attachments/assets/df304912-38a2-49d3-adef-db987dbe477e
+https://github.com/user-attachments/assets/d5fca0fc-6594-4592-a326-203ecfc8facc
+
 
 ### Clairvoyance - Arcane, Occult
 - Works mostly as it does in PF2E
@@ -17,7 +22,8 @@ https://github.com/user-attachments/assets/df304912-38a2-49d3-adef-db987dbe477e
 - Darkvision by default
 - Don't think theres a way to have the range be 500', but it is at the max allowable range.
 
-https://github.com/user-attachments/assets/ad7761dd-d480-40ff-9b51-c584b2b2de54
+https://github.com/user-attachments/assets/f73c4c2e-13e2-4b2a-ae9c-508528177d56
+
 
 ### Containment/Resilient Sphere - Arcane, Occult
 - So far as I know, there is no way for a status to have its own health. Instead, I have opted to have Containment grant an amount of temp HP equal to its HP in tabletop. When this temp HP is removed/destroyed, the effects go away.
@@ -26,7 +32,8 @@ https://github.com/user-attachments/assets/ad7761dd-d480-40ff-9b51-c584b2b2de54
 - Makes the target unable to take actions or reactions
 - Makes the target immune to clouds and surfaces
 
-https://github.com/user-attachments/assets/29845d31-c8ca-47f0-bc4c-b20d9f29706d
+https://github.com/user-attachments/assets/3d11844b-40ab-4785-89c3-85e5cb5ab934
+
 
 ### Planar Tether - Arcane, Divine, Occult
 - Counteracting doesn't really exist in BG3. Instead, this gives a status that prevents teleportation spells/actions. 
@@ -34,4 +41,4 @@ https://github.com/user-attachments/assets/29845d31-c8ca-47f0-bc4c-b20d9f29706d
 - Instead of a crit fail lasting for 1,000 turns, it'll last until a long rest.
 - NOTE: I'm not quite sure how to get the spell to stop forced teleport effects, like Group Transposition. Should work fine otherwise though.
 
-https://github.com/user-attachments/assets/77d1d635-3fce-424f-8dbf-1f6c27655de9
+https://github.com/user-attachments/assets/f4558fe9-631c-42b2-9054-8b853334246a
