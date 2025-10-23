@@ -18,7 +18,10 @@ https://github.com/user-attachments/assets/6d37069d-c8e8-4d1f-b909-54ffaf2d0292
 https://github.com/user-attachments/assets/ae7b26fe-8ee4-417e-8b37-919a58f2375d
 
 ### Etheric Shards - Arcane, Occult
-- Works mostly as it does in PF2E
+- Creates an aura that imposes DT on anyone inside.
+- While inside, grants a passive that applies a damage status when moving.
+- Has no actual scaling, as the next heighten would be at Rank 7. 
+- Can still cast at a higher rank if desired.
 
 https://github.com/user-attachments/assets/15800dc0-849b-467e-8311-7138e1cae424
 
