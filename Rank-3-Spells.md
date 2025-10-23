@@ -3,10 +3,18 @@
 - Makes targets immune to ground based surfaces and effects. This should not include wall spells, but let me know if it does.
 - Gives you a -2 attack bonus, as it does normally, and unlocks a "steady" action to give you a +2 to remove it. Let me know if this feels too bad for it's new effects.
 
-https://github.com/user-attachments/assets/dead2fda-79d2-4087-9675-1dfdc3181d1d
+https://github.com/user-attachments/assets/4c41a381-43dc-4429-946b-a860819180ea
+
+
+### Sea of Thought - Arcane, Occult
+- Creates an aura that gives the effects of Sea of Thought while you are inside it
+- Scales its AoE in meters instead of feet, this is a system limitation. Scaling has been kept as close as I can get it though.
+
+https://github.com/user-attachments/assets/6d51e099-5760-4b9d-8b9c-c83363f00927
+
 
 ### Organsight - All
 - Works mostly as it does in PF2E
 - Still working out how to have the caster be the only one to benefit from the extra damage, so look at it as a fun bonus benefit for now. The status gets removed when the target takes damage anyways. :)
 
-https://github.com/user-attachments/assets/abf7f75b-eaa9-427d-b11f-1350e96d1b95
+https://github.com/user-attachments/assets/ddf77bfa-8d49-4cd9-a83b-fa4d98a8059b
