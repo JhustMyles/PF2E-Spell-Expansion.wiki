@@ -25,6 +25,7 @@ https://github.com/user-attachments/assets/c982cd87-a098-4408-9055-7da4055e9fa5
 - Level 8+: Coming within range of a magic item or character with spell slots/focus spells will cause it to glow.
 
 https://github.com/user-attachments/assets/2bbf5e4b-c8b7-405e-8fc0-8310d993924d
+
 https://github.com/user-attachments/assets/bcccbb40-dccd-45a1-9faf-18623a273cb7
 
 
