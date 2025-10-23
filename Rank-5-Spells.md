@@ -16,3 +16,13 @@ https://github.com/user-attachments/assets/6d37069d-c8e8-4d1f-b909-54ffaf2d0292
 - Don't think theres a way to have the range be 500', but it is at the max allowable range.
 
 https://github.com/user-attachments/assets/ae7b26fe-8ee4-417e-8b37-919a58f2375d
+
+### Etheric Shards - Arcane, Occult
+- Works mostly as it does in PF2E
+https://github.com/user-attachments/assets/15800dc0-849b-467e-8311-7138e1cae424
+
+
+
+
+
+
