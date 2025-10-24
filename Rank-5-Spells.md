@@ -1,13 +1,15 @@
 ### Moon Frenzy - Primal
 - Functions as it does in PF2E
 
-https://github.com/user-attachments/assets/7c97b6bd-b22d-4a99-aca5-5043b5882fb9
+https://github.com/user-attachments/assets/f9dfcc84-bdf8-4d9f-a66c-144197942c45
+
 
 ### Telekinetic Haul - Arcane, Occult
 - Functions as Telekinesis from BG3, but limited to objects and items in the inventory.
 - Could not find a way to have the target radius be one size, and the distance from the targeted object to be another.
 
-https://github.com/user-attachments/assets/6d37069d-c8e8-4d1f-b909-54ffaf2d0292
+https://github.com/user-attachments/assets/fc67cb20-3df5-4591-b585-6c9ac1fb4157
+
 
 ### Scouting Eye- Arcane, Occult
 - Works mostly as it does in PF2E
@@ -15,7 +17,8 @@ https://github.com/user-attachments/assets/6d37069d-c8e8-4d1f-b909-54ffaf2d0292
 - Darkvision by default, Invulnerable so it has a tangible benefit over Phantasmal Minino
 - Don't think theres a way to have the range be 500', but it is at the max allowable range.
 
-https://github.com/user-attachments/assets/ae7b26fe-8ee4-417e-8b37-919a58f2375d
+https://github.com/user-attachments/assets/71cb45bb-7f8e-4e3b-91bf-49bc43933155
+
 
 ### Etheric Shards - Arcane, Occult
 - Creates an aura that imposes DT on anyone inside.
