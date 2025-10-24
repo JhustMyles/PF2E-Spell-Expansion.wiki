@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/c982cd87-a098-4408-9055-7da4055e9fa5
 - Level 1-7: Coming within range of a magic item or character with spell slots/focus spells will cause the caster to glow.
 - Level 8+: Coming within range of a magic item or character with spell slots/focus spells will cause it to glow.
 
-https://github.com/user-attachments/assets/2bbf5e4b-c8b7-405e-8fc0-8310d993924d
+https://github.com/user-attachments/assets/d1bac4f0-29a9-45d7-9003-04027969ac64
 
 https://github.com/user-attachments/assets/bcccbb40-dccd-45a1-9faf-18623a273cb7
 
